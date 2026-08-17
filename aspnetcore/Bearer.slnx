@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Bearer.Web/Bearer.Web.csproj" />
+  </Folder>
+</Solution>
